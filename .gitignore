@@ -1,0 +1,25 @@
+# Python/R/runtime caches
+__pycache__/
+.pytest_cache/
+.Rhistory
+.RData
+.Renviron
+
+# Local environments
+.venv/
+venv/
+env/
+.conda/
+
+# Pipeline state and generated outputs
+.pipeline_stamps/
+outputs/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# RStudio
+.Rproj.user/
+*.Rproj
